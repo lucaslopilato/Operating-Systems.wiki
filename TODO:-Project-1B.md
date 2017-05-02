@@ -29,7 +29,7 @@
 - use #ifdef / #endif preprocessor construct to bracket synchronization code in (rwlock.h/rwlock.cc) so that its compilation is controlled by the preprocessor symbol P1_SEMAPHORE
 
 ## Task 2:
-- Wesley
+- Wesley (implement the 4 Lock methods in synch.cc and add any thing necessary for synch.h)
 
 ## Task 3:
-- Lucas
+- Lucas (implement the 5 Condition methods in synch.cc and add any thing necessary for synch.h)
